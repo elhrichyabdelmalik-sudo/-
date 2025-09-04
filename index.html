@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini Professional Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'primary': 'hsl(210, 100%, 50%)',
+              'primary-focus': 'hsl(210, 100%, 60%)',
+              'primary-content': 'hsl(0, 0%, 100%)',
+
+              'secondary': 'hsl(210, 10%, 23%)',
+              'secondary-focus': 'hsl(210, 10%, 30%)',
+              'secondary-content': 'hsl(0, 0%, 100%)',
+              
+              'accent': 'hsl(210, 10%, 45%)',
+              'accent-focus': 'hsl(210, 10%, 55%)',
+              'accent-content': 'hsl(0, 0%, 100%)',
+              
+              'base-100': 'hsl(0, 0%, 100%)', // Light mode background
+              'base-200': 'hsl(0, 0%, 95%)',
+              'base-300': 'hsl(0, 0%, 90%)',
+              'base-content': 'hsl(0, 0%, 20%)',
+
+              'dark-base-100': 'hsl(215, 28%, 17%)', // Dark mode background
+              'dark-base-200': 'hsl(217, 25%, 14%)',
+              'dark-base-300': 'hsl(218, 22%, 11%)',
+              'dark-base-content': 'hsl(0, 0%, 90%)',
+
+              'success': 'hsl(150, 60%, 50%)',
+              'error': 'hsl(0, 70%, 60%)',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.17.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-base-100 dark:bg-dark-base-100 text-base-content dark:text-dark-base-content font-sans">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
